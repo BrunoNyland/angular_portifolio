@@ -1,0 +1,14 @@
+<canvas #bokehCanvas class="bokeh-canvas"></canvas>
+
+@if (isLoading()) {
+  <app-loading [fading]="isLoadingFading()" />
+}
+
+<div class="portfolio" [class.visible]="!isLoading()">
+  <app-nav />
+  <app-hero />
+  <app-about />
+  <app-skills />
+  <app-projects />
+  <app-contact />
+</div>

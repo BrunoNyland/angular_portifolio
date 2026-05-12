@@ -1,0 +1,25 @@
+:host {
+  display: block;
+  min-height: 100dvh;
+  position: relative;
+}
+
+.bokeh-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.portfolio {
+  position: relative;
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+.portfolio.visible {
+  opacity: 1;
+}
